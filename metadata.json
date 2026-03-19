@@ -1,0 +1,5 @@
+{
+  "name": "Square Matcher Puzzle",
+  "description": "A sliding block puzzle where you must move colorful shapes to form perfect squares. Features collision detection and grid-based logic.",
+  "requestFramePermissions": []
+}

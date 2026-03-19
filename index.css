@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 overflow-hidden select-none;
+    touch-action: none;
+  }
+}
+
+@layer components {
+  .brick-base {
+    @apply transition-shadow duration-200;
+    box-shadow: 
+      inset -2px -2px 0px rgba(0,0,0,0.05),
+      inset 2px 2px 0px rgba(255,255,255,0.1);
+  }
+  
+  .brick-dragging {
+    @apply shadow-2xl scale-105 z-50;
+    cursor: grabbing;
+  }
+
+  .brick-ghost {
+    @apply opacity-20 pointer-events-none;
+  }
+
+  .grid-cell {
+    @apply border border-slate-200/40;
+  }
+}
